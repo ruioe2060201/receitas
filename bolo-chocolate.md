@@ -18,3 +18,6 @@
 6. Bate as claras em castelo e envolve-as cuidadosamente na massa.
 7. Deita a massa numa forma untada e leva ao forno durante cerca de 30 a 35 minutos.
 8. Verifica a cozedura com um palito: se sair limpo, o bolo está pronto.
+
+## Conclusão
+Só comer
