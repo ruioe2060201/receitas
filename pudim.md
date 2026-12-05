@@ -1,0 +1,11 @@
+# Pudim
+
+## Ingredientes
+- 1 lata de leite condensado
+- 1 medida da lata de leite
+- 3 ovos
+
+## Preparação
+1. Mistura os ingredientes.
+2. Deita numa forma caramelizada.
+3. Coze em banho-maria até ficar firme.
