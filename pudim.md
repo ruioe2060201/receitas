@@ -4,6 +4,7 @@
 - 1 lata de leite condensado
 - 1 medida da lata de leite
 - 3 ovos
+- 1 xicara de açucar
 
 ## Preparação
 1. Mistura os ingredientes.
