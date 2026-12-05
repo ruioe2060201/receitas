@@ -9,3 +9,5 @@
 1. Mistura os ingredientes.
 2. Deita numa forma caramelizada.
 3. Coze em banho-maria até ficar firme.
+
+Acrescenta sugestão para servir o pudim!
