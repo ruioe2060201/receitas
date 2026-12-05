@@ -11,3 +11,5 @@
 3. Coze em banho-maria até ficar firme.
 
 Acrescenta sugestão para servir o pudim!
+
+Dica: deixa o pudim arrefecer antes de desenformar.
