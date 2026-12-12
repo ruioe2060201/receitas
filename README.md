@@ -1,3 +1,3 @@
 # Receitas da Avó
-Receitas simples para experimentar em casa.
+Receitas simples para cozinhar em família.
 Várias receitas ao seu dispor.
